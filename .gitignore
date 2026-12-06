@@ -4,3 +4,9 @@ venv/
 
 # Python cache
 __pycache__/
+
+# Required libraries
+requirements.txt
+
+# Repository structure
+struktura_repozitorija.docx
